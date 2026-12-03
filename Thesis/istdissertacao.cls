@@ -129,7 +129,7 @@
     \vspace{0.2cm}
     {\fontsize{12}{14}\selectfont Presidente: \ISTpresidente\par
     Orientador: Professor Doutor José Guilherme Teixeira de Almeida Milhano\par
-    Vogais: \ISTvogais\par}
+    Vogal: \ISTvogais\par}
     \vspace{0.7cm}
     {\bfseries\fontsize{14}{17}\selectfont \ISTdata\par}
     
